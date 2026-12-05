@@ -14,13 +14,14 @@ x install lazycut
 
 ## Code insight
 
-Total: **3,166** lines of code across **31** files in the top 5 languages.
+Total: **4,727** lines of code across **48** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 3,143 | 44 | 510 | 27 |
+| Go | 4,681 | 101 | 673 | 42 |
 | Makefile | 23 | 0 | 11 | 1 |
-| Markdown | 0 | 131 | 52 | 3 |
+| Sh | 23 | 4 | 5 | 1 |
+| Markdown | 0 | 135 | 54 | 4 |
 
 ## Source
 
@@ -30,27 +31,27 @@ Total: **3,166** lines of code across **31** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.4.0` (2026-09-18)
-- **Last commit**: 2026-09-17
+- **Last commit**: 2026-12-04
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 887 · **Forks**: 30 · **Open issues**: 8 · **Contributors**: 4
+- **Stars**: 888 · **Forks**: 30 · **Open issues**: 8 · **Contributors**: 4
 
 ## Totals (cumulative)
 
-- **Releases**: 12 · **Merged PRs**: 7 · **Open PRs**: 1 · **Closed issues**: 3 · **Open issues**: 5 · **Commits**: 51
+- **Releases**: 12 · **Merged PRs**: 25 · **Open PRs**: 0 · **Closed issues**: 4 · **Open issues**: 4 · **Commits**: 69
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-05 | 1 | 4 | 0 | 0 | 0 | 4 |
-| last180d | 2026-06-07 | 1 | 4 | 0 | 0 | 0 | 4 |
-| 360d | 2025-12-09 | 12 | 7 | 1 | 3 | 5 | 47 |
-| last720d | 2024-12-14 | 12 | 7 | 1 | 3 | 5 | 51 |
+| 30d | 2026-11-05 | 0 | 18 | 0 | 0 | 0 | 18 |
+| last60d | 2026-10-06 | 0 | 18 | 0 | 0 | 0 | 18 |
+| 90d | 2026-09-06 | 1 | 22 | 0 | 0 | 0 | 22 |
+| last180d | 2026-06-08 | 1 | 22 | 0 | 0 | 0 | 22 |
+| 360d | 2025-12-10 | 12 | 25 | 0 | 4 | 4 | 65 |
+| last720d | 2024-12-15 | 12 | 25 | 0 | 4 | 4 | 69 |
 
 ## Release assets
 
@@ -68,4 +69,4 @@ Install metadata for lazycut lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:43:23Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:06:10Z._
