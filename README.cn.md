@@ -14,11 +14,11 @@ x install lazycut
 
 ## 代码洞察
 
-合计: **4,727** 行代码（覆盖前 5 种语言、共 **48** 个文件）。
+合计: **4,933** 行代码（覆盖前 5 种语言、共 **48** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 4,681 | 101 | 673 | 42 |
+| Go | 4,887 | 106 | 692 | 42 |
 | Makefile | 23 | 0 | 11 | 1 |
 | Sh | 23 | 4 | 5 | 1 |
 | Markdown | 0 | 135 | 54 | 4 |
@@ -30,35 +30,46 @@ x install lazycut
 
 ## 发布
 
-- **最新版本**: `v0.4.0` (2026-09-18)
-- **最近提交**: 2026-12-04
-- **Release 含资产**: 2 个
+- **最新版本**: `v0.5.0` (2026-12-05)
+- **最近提交**: 2026-12-05
+- **Release 含资产**: 5 个
 
 ## 流行度
 
-- **Star**: 888 · **Fork**: 30 · **开放 issue**: 8 · **贡献者**: 4
+- **Star**: 892 · **Fork**: 30 · **开放 issue**: 11 · **贡献者**: 4
 
 ## 累计统计
 
-- **发布数**: 12 · **已合并 PR**: 25 · **开放 PR**: 0 · **已关闭 issue**: 4 · **开放 issue**: 4 · **提交数**: 69
+- **发布数**: 13 · **已合并 PR**: 31 · **开放 PR**: 0 · **已关闭 issue**: 7 · **开放 issue**: 4 · **提交数**: 75
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 18 | 0 | 0 | 0 | 18 |
-| last60d | 2026-10-06 | 0 | 18 | 0 | 0 | 0 | 18 |
-| 90d | 2026-09-06 | 1 | 22 | 0 | 0 | 0 | 22 |
-| last180d | 2026-06-08 | 1 | 22 | 0 | 0 | 0 | 22 |
-| 360d | 2025-12-10 | 12 | 25 | 0 | 4 | 4 | 65 |
-| last720d | 2024-12-15 | 12 | 25 | 0 | 4 | 4 | 69 |
+| 30d | 2026-11-06 | 1 | 24 | 0 | 0 | 3 | 0 |
+| last60d | 2026-10-07 | 1 | 24 | 0 | 0 | 3 | 0 |
+| 90d | 2026-09-07 | 2 | 28 | 0 | 0 | 3 | 0 |
+| last180d | 2026-06-09 | 2 | 28 | 0 | 0 | 3 | 0 |
+| 360d | 2025-12-11 | 13 | 31 | 0 | 7 | 4 | 0 |
+| last720d | 2024-12-16 | 13 | 31 | 0 | 7 | 4 | 75 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [lazycut_0.4.0_checksums.txt](https://github.com/ozemin/lazycut/releases/download/v0.4.0/lazycut_0.4.0_checksums.txt) | 100 B | `other` |
-| [lazycut_0.4.0_darwin_arm64.tar.gz](https://github.com/ozemin/lazycut/releases/download/v0.4.0/lazycut_0.4.0_darwin_arm64.tar.gz) | 1.5 MiB | `native/darwin/arm64` |
+| [lazycut_0.5.0_checksums.txt](https://github.com/ozemin/lazycut/releases/download/v0.5.0/lazycut_0.5.0_checksums.txt) | 396 B | `other` |
+| [lazycut_0.5.0_darwin_amd64.tar.gz](https://github.com/ozemin/lazycut/releases/download/v0.5.0/lazycut_0.5.0_darwin_amd64.tar.gz) | 1.7 MiB | `native/darwin/x64` |
+| [lazycut_0.5.0_darwin_arm64.tar.gz](https://github.com/ozemin/lazycut/releases/download/v0.5.0/lazycut_0.5.0_darwin_arm64.tar.gz) | 1.7 MiB | `native/darwin/arm64` |
+| [lazycut_0.5.0_windows_amd64.zip](https://github.com/ozemin/lazycut/releases/download/v0.5.0/lazycut_0.5.0_windows_amd64.zip) | 1.8 MiB | `native/win/x64` |
+| [lazycut_0.5.0_windows_arm64.zip](https://github.com/ozemin/lazycut/releases/download/v0.5.0/lazycut_0.5.0_windows_arm64.zip) | 1.6 MiB | `native/win/arm64` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/lazycut) 上共有 **2** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**1** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.5.0` | ✅ latest |
 
 ## 改进这些数据
 
@@ -69,4 +80,4 @@ lazycut 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T09:06:11Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T08:58:12Z._
