@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1730701,
       "digest": "sha256:0d0d574ffefc5b240519b4af6b89af5ce4acdd8dc3f06ee81917b6a5116b7e08",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-05T10:26:16Z",
       "updated_at": "2026-12-05T10:26:16Z",
       "browser_download_url": "https://github.com/ozemin/lazycut/releases/download/v0.5.0/lazycut_0.5.0_darwin_arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 1888833,
       "digest": "sha256:cd8c40a49c2be72327565ea3cfda18dd46134bcb0ab085db0e448d3f5493494d",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-05T10:26:16Z",
       "updated_at": "2026-12-05T10:26:16Z",
       "browser_download_url": "https://github.com/ozemin/lazycut/releases/download/v0.5.0/lazycut_0.5.0_windows_amd64.zip"
