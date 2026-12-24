@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1833521,
       "digest": "sha256:887555d3fe93f4e4d6725257f2857f61d8513e340b6cff9c4fdca22485b3f939",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-05T10:26:16Z",
       "updated_at": "2026-12-05T10:26:16Z",
       "browser_download_url": "https://github.com/ozemin/lazycut/releases/download/v0.5.0/lazycut_0.5.0_darwin_amd64.tar.gz"
