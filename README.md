@@ -36,7 +36,7 @@ Total: **4,933** lines of code across **48** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 902 · **Forks**: 31 · **Open issues**: 11 · **Contributors**: 4
+- **Stars**: 903 · **Forks**: 31 · **Open issues**: 11 · **Contributors**: 4
 
 ## Totals (cumulative)
 
@@ -46,12 +46,12 @@ Total: **4,933** lines of code across **48** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 24 | 1 | 0 | 3 | 24 |
-| last60d | 2026-10-26 | 1 | 24 | 1 | 0 | 3 | 24 |
-| 90d | 2026-09-26 | 1 | 24 | 1 | 0 | 3 | 24 |
-| last180d | 2026-06-28 | 2 | 28 | 1 | 0 | 3 | 28 |
-| 360d | 2025-12-30 | 13 | 31 | 1 | 7 | 4 | 71 |
-| last720d | 2025-01-04 | 13 | 31 | 1 | 7 | 4 | 75 |
+| 30d | 2026-11-26 | 1 | 24 | 1 | 0 | 3 | 24 |
+| last60d | 2026-10-27 | 1 | 24 | 1 | 0 | 3 | 24 |
+| 90d | 2026-09-27 | 1 | 24 | 1 | 0 | 3 | 24 |
+| last180d | 2026-06-29 | 2 | 28 | 1 | 0 | 3 | 28 |
+| 360d | 2025-12-31 | 13 | 31 | 1 | 7 | 4 | 71 |
+| last720d | 2025-01-05 | 13 | 31 | 1 | 7 | 4 | 75 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for lazycut lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:04:12Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:40:15Z._
