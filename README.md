@@ -46,12 +46,12 @@ Total: **4,933** lines of code across **48** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 24 | 2 | 0 | 3 | 24 |
-| last60d | 2026-11-02 | 1 | 24 | 2 | 0 | 3 | 24 |
-| 90d | 2026-10-03 | 1 | 24 | 2 | 0 | 3 | 24 |
-| last180d | 2026-07-05 | 2 | 28 | 2 | 0 | 3 | 28 |
-| 360d | 2026-01-06 | 13 | 31 | 2 | 7 | 4 | 71 |
-| last720d | 2025-01-11 | 13 | 31 | 2 | 7 | 4 | 75 |
+| 30d | 2026-12-03 | 1 | 24 | 2 | 0 | 3 | 24 |
+| last60d | 2026-11-03 | 1 | 24 | 2 | 0 | 3 | 24 |
+| 90d | 2026-10-04 | 1 | 24 | 2 | 0 | 3 | 24 |
+| last180d | 2026-07-06 | 2 | 28 | 2 | 0 | 3 | 28 |
+| 360d | 2026-01-07 | 13 | 31 | 2 | 7 | 4 | 71 |
+| last720d | 2025-01-12 | 13 | 31 | 2 | 7 | 4 | 75 |
 
 ## Release assets
 
@@ -63,14 +63,6 @@ Total: **4,933** lines of code across **48** files in the top 5 languages.
 | [lazycut_0.5.0_windows_amd64.zip](https://github.com/ozemin/lazycut/releases/download/v0.5.0/lazycut_0.5.0_windows_amd64.zip) | 1.8 MiB | `native/win/x64` |
 | [lazycut_0.5.0_windows_arm64.zip](https://github.com/ozemin/lazycut/releases/download/v0.5.0/lazycut_0.5.0_windows_arm64.zip) | 1.6 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **3** distros on [repology.org](https://repology.org/project/lazycut). **1** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.5.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for lazycut lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `lazycut` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -80,4 +72,4 @@ Install metadata for lazycut lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:46:13Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:14:44Z._
